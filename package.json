@@ -1,0 +1,22 @@
+{
+  "name": "av1-api-node",
+  "version": "1.0.0",
+  "description": "API Node.js com Express",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node src/server.js",
+    "start": "node src/server.js",
+    "test": "echo \"Sem testes configurados\""
+  },
+  "keywords": [
+    "api",
+    "express",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
